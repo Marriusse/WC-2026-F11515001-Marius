@@ -44,9 +44,14 @@ The network is deployed using OpenAirInterface (OAI).
 The network is deployed using OpenAirInterface (OAI) with an F1-split gNB architecture, where the gNB is separated into a Central Unit (CU) and a Distributed Unit (DU). 
 Students will observe and analyze the communication between different network components, including CU, DU, 5G Core and UEs.  The lab also introduces important protocols such as F1AP, NGAP, GTP, RLC, and E2AP.
   - Delivery: [Lab4 Folder](https://github.com/Marriusse/WC-2026-F11515001-Marius/tree/6f213fdae2a691832e37619ade1bfaff40e3072e/lab4)
-  - [ ] Peer review: [vote top 3](https://forms.gle/dZknk7FfgeMVy5gW8)
-
-
-
+  - [x] Peer review: [vote top 3](https://forms.gle/dZknk7FfgeMVy5gW8)
+ 
+- **LAB5: From Initial Access to RRC Connection Setup**
+  - Assignment Information: [Lab5](https://github.com/zongyi0311/WC-course-2026/tree/main/Lab5)
+  - Goal:
+Trace a successful 5G NR Initial Access procedure from cell search to `RRC_CONNECTED`. Using UE logs and a Wireshark MAC-NR PCAP, identify MIB/SIB1, 4-step Random Access, and RRC setup messages, reconstruct the UE–gNB message sequence (MSC diagram), and distinguish RAN access from 5GC registration.
+  - Delivery: [Lab5 Completed](https://github.com/Marriusse/WC-2026-F11515001-Marius/blob/09049e882578ac08161d78b0e8a084fcaec47b66/LAB5.md)
+  - [ ] Peer review: [Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLSfpKvx7YearQIE6tBgbepTxCc5qGPC8sktOcpu58qNb8HB_iA/viewform)
+    
 
 
